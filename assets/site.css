@@ -306,13 +306,18 @@ a:hover { text-decoration-color: currentColor; }
   .case-body { grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); align-items: start; }
 }
 
-.pipeline { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1rem; }
+/* the pipeline is a size container so its six stages always divide evenly:
+   1 column under 19rem, 2 to 34rem, 3 to 54rem, 6 above. No 4+2 or 5+1 rows. */
+.pipeline { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1rem; container: pipe / inline-size; }
 .pipe {
   list-style: none;
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(9.5rem, 100%), 1fr));
+  grid-template-columns: minmax(0, 1fr);
   gap: 4px;
 }
+@container pipe (min-width: 19rem) { .pipe { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@container pipe (min-width: 34rem) { .pipe { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@container pipe (min-width: 54rem) { .pipe { grid-template-columns: repeat(6, minmax(0, 1fr)); } }
 .pipe li {
   background: var(--ink);
   color: var(--paper);
@@ -323,7 +328,9 @@ a:hover { text-decoration-color: currentColor; }
   gap: 0.3rem;
 }
 .pipe-stage { font-size: 1.0625rem; font-weight: 560; letter-spacing: -0.01em; line-height: 1.2; }
-.pipe-meta { font-size: var(--text-xs); line-height: 1.35; color: var(--muted-ink); }
+.pipe-meta { font-size: var(--text-xs); line-height: 1.35; color: var(--muted-ink); text-wrap: balance; }
+/* keep each "word /" pair whole so a wrapped line never starts with a slash */
+.pipe-meta span { white-space: nowrap; }
 .pipe li.pipe-gate { background: var(--signal); color: var(--ink); }
 .pipe li.pipe-gate .pipe-meta { color: var(--ink); font-weight: 500; }
 .pipeline figcaption { font-size: var(--text-sm); line-height: 1.5; color: var(--muted); max-width: 62ch; }
@@ -585,6 +592,8 @@ a:hover { text-decoration-color: currentColor; }
    Print
    -------------------------------------------------------------------------- */
 
+/* Print is deliberately forced to pure black on white, ink on paper, not the
+   screen tokens: printers drop the warm paper and amber plate. */
 @media print {
   @page { size: A4; margin: 11mm 12mm 10mm; }
 
