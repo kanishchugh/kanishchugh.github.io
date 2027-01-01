@@ -331,6 +331,7 @@ a:hover { text-decoration-color: currentColor; }
 .contact-inner { display: grid; gap: clamp(1rem, 2.5vw, 1.5rem); }
 .contact-line { font-size: clamp(1.125rem, 1rem + 0.8vw, 1.5rem); line-height: 1.42; font-weight: 460; letter-spacing: -0.012em; max-width: 42ch; }
 .contact-line a { color: var(--paper); text-decoration-color: var(--signal); text-decoration-thickness: 2px; overflow-wrap: anywhere; }
+.contact-line a[href^="tel"] { white-space: nowrap; }
 .contact-line a:hover { color: var(--signal); }
 .contact-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem 1rem; }
 .copy-status { font-size: var(--text-sm); color: var(--muted-ink); min-height: 1.4em; }
