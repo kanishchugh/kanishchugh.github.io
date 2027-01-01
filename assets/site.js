@@ -1,8 +1,7 @@
-/* Kanish Chugh portfolio: small progressive enhancements.
+/* Kanish Chugh resume page: small progressive enhancements.
    1. Copy-email button with a visible status message.
-   2. Open a <details> note when the URL hash points at it.
-   3. Open all notes for printing.
-   4. Print button on the automation one-pager.
+   2. Open a note when the URL hash points at it.
+   3. Print buttons.
    Everything else is plain HTML and CSS. */
 (function () {
   'use strict';
@@ -67,12 +66,7 @@
   window.addEventListener('hashchange', openFromHash);
   openFromHash();
 
-  /* 3. Printing: every note readable on paper */
-  window.addEventListener('beforeprint', function () {
-    document.querySelectorAll('details').forEach(function (d) { d.open = true; });
-  });
-
-  /* 4. Print buttons */
+  /* 3. Print buttons */
   document.querySelectorAll('[data-action="print"]').forEach(function (button) {
     button.addEventListener('click', function () { window.print(); });
   });
