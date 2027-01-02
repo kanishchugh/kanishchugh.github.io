@@ -34,9 +34,10 @@
 
   <main id="main">
 
-    <section class="hero" aria-labelledby="hero-title">
+    <div class="hero">
       <div class="wrap hero-grid">
-        <div class="hero-copy">
+        <div class="hero-main">
+        <section class="hero-copy" aria-labelledby="hero-title">
           <h1 class="hero-name" id="hero-title">
             <span class="ts-sign" data-ts-min="7">
             <span class="ts-sign-name">Kanish Chugh</span>
@@ -50,7 +51,8 @@
             <a class="btn btn--signal" href="#projects">See selected work</a>
             <button class="btn btn--ghost no-print" type="button" data-action="print">Print / save PDF</button>
           </div>
-          <p class="hero-meta"><span class="nw">Ghaziabad, Uttar Pradesh, India</span> <span class="nw"><span class="dot" aria-hidden="true">·</span> <a href="tel:+919990101990">+91 999 010 1990</a></span> <span class="nw"><span class="dot" aria-hidden="true">·</span> <a href="mailto:kanishchugh2001@gmail.com">kanishchugh2001@<wbr>gmail.com</a></span> <span class="dot" aria-hidden="true">&middot;</span> <span class="nw"><a href="https://linkedin.com/in/kanishchugh">linkedin.com/in/kanishchugh</a></span> <span class="nw"><span class="dot" aria-hidden="true">·</span> <a href="https://github.com/kanishchugh">github.com/kanishchugh</a></span></p>
+        </section>
+        <p class="hero-meta"><span class="nw">Ghaziabad, Uttar Pradesh, India</span> <span class="nw"><a href="tel:+919990101990">+91 999 010 1990</a></span> <span class="nw"><a href="mailto:kanishchugh2001@gmail.com">kanishchugh2001@<wbr>gmail.com</a></span> <span class="nw"><a href="https://linkedin.com/in/kanishchugh">linkedin.com/in/kanishchugh</a></span> <span class="nw"><a href="https://github.com/kanishchugh">github.com/kanishchugh</a></span></p>
         </div>
         <aside class="hero-board" data-anim aria-labelledby="hb-title">
           <div class="hb">
@@ -83,13 +85,39 @@
           <p class="hb-foot">A drawing of the fleet described under Selected projects, not a screenshot.</p>
         </aside>
       </div>
-    </section>
+    </div>
 
 <section class="sec" id="summary" aria-labelledby="summary-title">
       <div class="wrap sec-grid">
         <h2 class="sec-label" id="summary-title">Summary</h2>
         <div class="sec-body">
           <p class="summary">Data Analyst and automation engineer with 3 years building GenAI-powered tooling, Retrieval-Augmented Generation (RAG) systems, and end-to-end automation harnesses in Python, SQL, and Power BI. Designed and shipped a LangChain/pgvector RAG chatbot for self-serve employee onboarding, and re-engineered legacy Alteryx workflows into Python-based, AI-ready data pipelines as de facto systems architect for a SharePoint-to-self-hosted SQL Server migration. Delivered <span class="fig" data-count="200000" data-fmt="usd">$200,000</span>+ in audited annual cost savings and cut data-processing turnaround by <span class="fig" data-count="75">75</span>% through workflow automation. Additional background in machine learning and statistical modeling (TensorFlow, PyTorch, scikit-learn).</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats" id="outcomes" aria-labelledby="outcomes-title">
+      <div class="wrap sec-grid">
+        <h2 class="sec-label" id="outcomes-title">Outcomes</h2>
+        <div class="sec-body">
+          <div class="stats-grid">
+            <div class="stat">
+              <p class="stat-num"><span class="fig" data-count="200000" data-fmt="usd">$200,000</span>+</p>
+              <p class="stat-label">in audited annual cost savings</p>
+            </div>
+            <div class="stat">
+              <p class="stat-num"><span class="fig" data-count="75">75</span>%</p>
+              <p class="stat-label">faster turnaround; processing cut from 4 days to 1</p>
+            </div>
+            <div class="stat">
+              <p class="stat-num"><span class="fig" data-count="120">120</span>+</p>
+              <p class="stat-label">hours saved per month in repetitive administrative tasks</p>
+            </div>
+            <div class="stat">
+              <p class="stat-num"><span class="fig" data-count="15">15</span>+</p>
+              <p class="stat-label">team members trained on Power Automate, Power BI and self-service AI tooling</p>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -165,7 +193,7 @@
               </ol>
               <figcaption>The run stops at the gate until a person answers. Replans are capped at three. Tests run after each coder edit.</figcaption>
             </figure>
-            <figure class="shots plate">
+            <figure class="shots">
               <div class="shots-grid">
                 <div class="shot shot--main">
                   <img src="assets/img/harness-pipeline-run.webp" width="1237" height="756" loading="lazy" decoding="async" alt="A dark terminal window showing the harness CLI: a block of config settings, then harness session list with twelve sessions (id, running or completed, cost, stage count, task), then harness session show 728841736337 — a completed run at $0.0043 with its planner, architect, coder and reviewer stages and token counts.">
@@ -198,7 +226,7 @@
               <figure class="fleet-fig" data-anim>
               <svg class="fleet-svg" viewBox="0 0 340 628" role="img" aria-labelledby="fleet-svg-title fleet-svg-desc" focusable="false">
                 <title id="fleet-svg-title">The Hermes agent fleet on one gateway</title>
-                <desc id="fleet-svg-desc">Kanish at the top as the human, on the default profile. Below, one Hermes gateway process holds cron pipelines, a SQLite kanban board, a dispatcher that claims ready cards and spawns one worker session per card, eleven more profiles (alpha, venture, beta, gamma, delta, digital-products, bizscout, jobscout, jobapply, shorts, play.pause.maybe) and a row of MCP tool calls — twelve profiles in all. An amber gate path runs from the board back up to the human: a blocked card becomes lettered options on Telegram.</desc>
+                <desc id="fleet-svg-desc">Kanish at the top as the human, on the default profile. Below, one Hermes gateway process holds cron pipelines, a SQLite kanban board, a dispatcher that claims ready cards and spawns one worker session per card, eleven more profiles (alpha, venture, beta, gamma, delta, digital-products, bizscout, jobscout, jobapply, shorts, play.pause.maybe) and a row of MCP tool calls — twelve profiles in all. A lime gate path runs from the board back up to the human: a blocked card becomes lettered options on Telegram.</desc>
                 <rect x="10" y="0" width="320" height="58" rx="2" fill="var(--ink)"/>
                 <text x="22" y="21" class="f-cap" fill="var(--signal)">THE HUMAN · DEFAULT PROFILE</text>
                 <text x="22" y="44" class="f-h" fill="var(--paper)">Kanish — terminal · phone</text>
@@ -286,9 +314,15 @@
             <p class="project-meta">Hermes Agent, SQLite kanban board, gateway-embedded dispatcher, cron, MCP, Telegram for approval routing · personal setup, not published</p>
           </article>
 
-          <article class="project" id="cognibridge" aria-labelledby="project-cognibridge">
+          <article class="project project--compact" id="cognibridge" aria-labelledby="project-cognibridge">
             <h3 class="project-title" id="project-cognibridge">CogniBridge</h3>
-            <p class="project-dek">An AI companion for dementia care: voice conversations, memory scaffolding and a real-time family link. Private repo.</p>
+            <p class="project-dek">An AI companion for dementia care: voice conversations, memory scaffolding and a real-time family link.</p>
+            <ul class="cogni-row">
+              <li><span class="cogni-k">Voice</span><span class="cogni-v">voice conversations</span></li>
+              <li><span class="cogni-k">Memory</span><span class="cogni-v">memory scaffolding</span></li>
+              <li><span class="cogni-k">Family</span><span class="cogni-v">real-time family link</span></li>
+            </ul>
+            <p class="project-meta">Private repo · no public link</p>
           </article>
         </div>
       </div>
@@ -353,6 +387,7 @@
             <details class="note" id="note-rag">
             <summary>
               <h3>RAG is a retrieval problem</h3>
+              <p class="note-ex">Chunking sets the ceiling; test a few sizes against real questions.</p>
               <span class="note-toggle" aria-hidden="true"></span>
             </summary>
             <div class="note-body">
@@ -371,6 +406,7 @@
             <details class="note" id="note-gates">
             <summary>
               <h3>Harness engineering: gates over prompts</h3>
+              <p class="note-ex">If nobody answers the gate, the run stays where it is.</p>
               <span class="note-toggle" aria-hidden="true"></span>
             </summary>
             <div class="note-body">
@@ -387,6 +423,7 @@
             <details class="note" id="note-mcp">
             <summary>
               <h3>MCP is an interface, not a wrapper</h3>
+              <p class="note-ex">The description is prompt text; the schema is what a validator enforces.</p>
               <span class="note-toggle" aria-hidden="true"></span>
             </summary>
             <div class="note-body">
@@ -404,6 +441,7 @@
             <details class="note" id="note-agents">
             <summary>
               <h3>Agents vs folder structure</h3>
+              <p class="note-ex">Start with one agent and a well-documented folder.</p>
               <span class="note-toggle" aria-hidden="true"></span>
             </summary>
             <div class="note-body">
@@ -420,6 +458,7 @@
             <details class="note" id="note-watching">
             <summary>
               <h3>What I'm watching in AI right now</h3>
+              <p class="note-ex">Agent evals, context engineering and cost: what changes what I build.</p>
               <span class="note-toggle" aria-hidden="true"></span>
             </summary>
             <div class="note-body">
@@ -445,13 +484,18 @@
     <div class="wrap contact-inner">
       <h2 class="sec-label sec-label--ink" id="contact-title">Contact</h2>
       <div class="contact-body">
-      <p class="contact-line">Email <a href="mailto:kanishchugh2001@gmail.com">kanishchugh2001@<wbr>gmail.com</a>, or call <a href="tel:+919990101990">+91 999 010 1990</a>. Also on <a href="https://linkedin.com/in/kanishchugh">LinkedIn</a> and <a href="https://github.com/kanishchugh">GitHub</a>. Email is the fastest way to reach me.</p>
+      <p class="contact-lead">Email is the fastest way to reach me.</p>
+      <p class="contact-mail-line"><a class="contact-mail" href="mailto:kanishchugh2001@gmail.com">kanishchugh2001@<wbr>gmail.com</a></p>
       <div class="contact-actions">
         <button class="btn btn--signal" type="button" data-copy-email="kanishchugh2001@gmail.com" aria-describedby="copy-status">Copy email</button>
         <span class="copy-status" id="copy-status" role="status" aria-live="polite"></span>
       </div>
+      <ul class="contact-links">
+        <li><span class="contact-k">Phone</span> <a href="tel:+919990101990">+91 999 010 1990</a></li>
+        <li><span class="contact-k">LinkedIn</span> <a href="https://linkedin.com/in/kanishchugh">linkedin.com/in/kanishchugh</a></li>
+        <li><span class="contact-k">GitHub</span> <a href="https://github.com/kanishchugh">github.com/kanishchugh</a></li>
+      </ul>
       <p class="footer-meta">Kanish Chugh · Ghaziabad, Uttar Pradesh, India</p>
-    
       </div>
     </div>
   </footer>
